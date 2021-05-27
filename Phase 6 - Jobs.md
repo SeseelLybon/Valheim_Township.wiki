@@ -1,5 +1,7 @@
-# Phase 6 - that time your minions made a union against you
-Upgrading minions to villagers
+# Phase 6 - Jobs & Needs
+> Upgrading minions to villagers
+
+> Or that time your minions made a union against you
 
 ## Needs & Desires
 Villagers need a few base items to stay with you;

@@ -1,4 +1,5 @@
-# Phase 4 - The worst part; GUI
+# Phase 4 - GUI
+> My Personal Bad Place
 Adding a GUI to show the info neater, will need it later for NPC's.
 
 ## The Settlement Manager

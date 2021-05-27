@@ -3,6 +3,13 @@ Hopefully this is a cleaner way of doing things rather than dumping it all in th
 
 
 
+## Future todo's
+
+Getting proper assets
+Thread-safety
+Networking
+Area
+
 
 ### Credits
 (if I keep track of them)
