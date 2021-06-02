@@ -3,38 +3,43 @@ Hopefully this is a cleaner way of doing things rather than dumping it all in th
 
 
 
-## Future todo's
 
-Getting proper assets
-Thread-safety
-Networking
-Area
+
 
 ##MoSCoW
 
-# Must Have
+### Must Have
 Access to all resources in a settlement
-Map markers
-Basic automation 
+Map markers/visuals 	(where settlements are and their SOI, show connections, show SOI/radiai)
+Basic automation	(refilling smelters, spinners, mills, refueling torches, campfires and ect)
 
-# Should have
+### Should have
 NPC's pretending to do tasks.
 Job system for complex crafting, priority settings
-Interactions between settlements; sharing resources
+Interactions between settlements; moving resources around
+Multiplayer
 
-# Could have
+### Could have
 Plots like in SimSettlements.
 Library functions for other modders to hook in.
 Factions, yarldom, fiefs, ect; politics
 Soft pvp
 Army management, infield reinforcements, world patrols
 
-# Won't have
+### Won't have
 NPC doing actual jobs and not just pretending.
 Quests, conversations/dialouge
 Settlements as part of world generation.
 
-### Credits
+
+## Phases
+
+Phases are to be overhauled.
+
+
+
+
+## Credits
 (if I keep track of them)
 Valheim devs for making the game
 Valheim modding discord & Community for the help
